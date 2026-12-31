@@ -1,0 +1,20 @@
+{
+  "name": "appin",
+  "interface": {
+    "displayName": "AppIn"
+  },
+  "plugins": [
+    {
+      "name": "appin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/app-in-io/appin-ai-connector.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

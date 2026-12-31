@@ -1,0 +1,4 @@
+interface:
+  display_name: "AppIn knowledge"
+  short_description: "Prepare and upload chatbot knowledge"
+  default_prompt: "Use $appin-knowledge to turn the pages and documents of my shop into knowledge files for my AppIn chatbot, check them and upload them."

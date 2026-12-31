@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "appin",
+  "version": "1.0.0",
+  "description": "Prepare knowledge files for an AppIn shop chatbot from the pages and documents of a shop, check them and upload them. Connects the AppIn MCP server and adds one skill.",
+  "author": {
+    "name": "AppIn",
+    "url": "https://app-in.io"
+  },
+  "homepage": "https://github.com/app-in-io/appin-ai-connector#readme",
+  "repository": "https://github.com/app-in-io/appin-ai-connector",
+  "license": "Apache-2.0",
+  "keywords": [
+    "appin",
+    "chatbot",
+    "knowledge-base",
+    "ecommerce",
+    "woocommerce",
+    "shopify",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AppIn",
+        "shortDescription": "Prepare chatbot knowledge",
+        "longDescription": "Connects your AppIn account. The assistant reads the AppIn rules for knowledge files, turns the pages and documents of your shop into files in that format, checks each file and uploads it to your shop chatbot. The server checks the format of each file and looks for personal data in its text. You can also list the knowledge files of a site, read their status and delete a file.",
+        "developerName": "AppIn",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://app-in.io",
+        "privacyPolicyURL": "https://app-in.io/privacy",
+        "termsOfServiceURL": "https://app-in.io/terms",
+        "defaultPrompt": [
+          "Use AppIn to turn my delivery and returns pages into knowledge files for my shop chatbot.",
+          "Use AppIn to check this FAQ document and upload it to my chatbot.",
+          "Use AppIn to list the knowledge files of my site and show the ones that failed."
+        ]
+      }
+    }
+  }
+}

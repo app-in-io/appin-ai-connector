@@ -1,0 +1,10 @@
+{
+  "name": "appin",
+  "version": "1.0.0",
+  "description": "Prepare knowledge files for an AppIn shop chatbot from the pages and documents of a shop, check them and upload them. Connects the AppIn MCP server and adds one skill.",
+  "mcpServers": {
+    "appin": {
+      "httpUrl": "https://my.app-in.io/mcp"
+    }
+  }
+}

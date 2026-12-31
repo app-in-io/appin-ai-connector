@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "appin",
+  "owner": {
+    "name": "AppIn",
+    "url": "https://app-in.io"
+  },
+  "description": "The AppIn plugin: knowledge files for an AppIn shop chatbot.",
+  "plugins": [
+    {
+      "name": "appin",
+      "source": "./",
+      "description": "Prepare knowledge files for an AppIn shop chatbot from the pages and documents of a shop, check them and upload them. Connects the AppIn MCP server and adds one skill.",
+      "category": "productivity"
+    }
+  ]
+}
