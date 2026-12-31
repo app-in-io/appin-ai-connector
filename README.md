@@ -204,6 +204,8 @@ The text of a file goes from your assistant to the AppIn server only when the as
 ## For maintainers
 
 - The version is in three files: `.claude-plugin/plugin.json`, `plugin.json` and `gemini-extension.json`. Change all three.
+- The icon is `assets/icon.png`: a square PNG of 1024 px with a background that is not transparent. Three fields name it:
+  `icon` in `.claude-plugin/plugin.json`, and `logo` and `composerIcon` in `plugin.json`.
 - The server address is in three files: `.mcp.json`, `mcp.json` and `gemini-extension.json`.
 - The OAuth addresses in `mcp.json` must equal the ones in
   `https://mcp.app-in.io/.well-known/oauth-authorization-server`.
