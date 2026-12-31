@@ -21,7 +21,7 @@ knowledge files for your [AppIn](https://app-in.io) shop chatbot, checks them an
 
 The plugin holds two things:
 
-- **The AppIn MCP server** (`https://my.app-in.io/mcp`). It gives the assistant six tools:
+- **The AppIn MCP server** (`https://mcp.app-in.io/mcp`). It gives the assistant six tools:
 
   | Tool | What it does |
   |---|---|
@@ -78,7 +78,7 @@ With the plugin:
 Without the plugin, the server alone:
 
 1. Open **Customize > Connectors** and add a custom connector.
-2. Enter the address `https://my.app-in.io/mcp`.
+2. Enter the address `https://mcp.app-in.io/mcp`.
 3. Connect it and sign in with your AppIn account.
 
 ## Install in Codex
@@ -107,7 +107,7 @@ For everyone, the server alone:
 
 1. Open [chatgpt.com/plugins](https://chatgpt.com/plugins).
 2. Select the plus button, then **Add custom MCP server**.
-3. Enter a name (AppIn), a description and the address `https://my.app-in.io/mcp`.
+3. Enter a name (AppIn), a description and the address `https://mcp.app-in.io/mcp`.
 4. Choose OAuth as the authentication and confirm.
 5. Select **Create as a plugin** and review the six tools.
 6. Install the plugin, sign in with your AppIn account and start a new chat. Select the plugin with `@`.
@@ -206,7 +206,7 @@ The text of a file goes from your assistant to the AppIn server only when the as
 - The version is in three files: `.claude-plugin/plugin.json`, `plugin.json` and `gemini-extension.json`. Change all three.
 - The server address is in three files: `.mcp.json`, `mcp.json` and `gemini-extension.json`.
 - The OAuth addresses in `mcp.json` must equal the ones in
-  `https://my.app-in.io/.well-known/oauth-authorization-server`.
+  `https://mcp.app-in.io/.well-known/oauth-authorization-server`.
 - The skill must not name an AI product, and the listing texts must not name a price or another product.
 - Check that every manifest is valid JSON before a release:
 
