@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "appin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prepare knowledge files for an AppIn shop chatbot from the pages and documents of a shop, check them and upload them. Connects the AppIn MCP server and adds one skill.",
   "author": {
     "name": "AppIn",
@@ -26,6 +26,9 @@
         "shortDescription": "Prepare chatbot knowledge",
         "longDescription": "Connects your AppIn account. The assistant reads the AppIn rules for knowledge files, turns the pages and documents of your shop into files in that format, checks each file and uploads it to your shop chatbot. The server checks the format of each file and looks for personal data in its text. You can also list the knowledge files of a site, read their status and delete a file.",
         "developerName": "AppIn",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#37B7FF",
         "category": "Productivity",
         "capabilities": [
           "Read",
