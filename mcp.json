@@ -3,14 +3,14 @@
   "mcpServers": {
     "appin": {
       "type": "streamable-http",
-      "url": "https://my.app-in.io/mcp",
+      "url": "https://mcp.app-in.io/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "authorizationUrl": "https://my.app-in.io/mcp/oauth/authorize",
-            "tokenUrl": "https://my.app-in.io/mcp/oauth/token",
-            "registrationUrl": "https://my.app-in.io/mcp/oauth/register",
+            "authorizationUrl": "https://mcp.app-in.io/mcp/oauth/authorize",
+            "tokenUrl": "https://mcp.app-in.io/mcp/oauth/token",
+            "registrationUrl": "https://mcp.app-in.io/mcp/oauth/register",
             "client": {
               "mode": "dcr"
             }

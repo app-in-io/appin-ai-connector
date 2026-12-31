@@ -2,7 +2,7 @@
   "mcpServers": {
     "appin": {
       "type": "http",
-      "url": "https://my.app-in.io/mcp"
+      "url": "https://mcp.app-in.io/mcp"
     }
   }
 }
